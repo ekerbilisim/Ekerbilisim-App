@@ -1,0 +1,6 @@
+{
+  "name": "Eker Bilisim App",
+  "description": "Localized mobile-optimized web application for Eker Bilisim, featuring seamless Android WebView integration and edge-based routing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

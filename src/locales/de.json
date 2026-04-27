@@ -1,0 +1,13 @@
+{
+  "hero": {
+    "title": "Zukunft der Technologie",
+    "subtitle": "Beschleunigen Sie Ihre digitale Transformation mit Eker Bilisim. Zuverlässige, schnelle und skalierbare Lösungen.",
+    "cta": "Kontaktiere uns"
+  },
+  "features": {
+    "title": "Unsere Dienstleistungen",
+    "f1": "Webentwicklung",
+    "f2": "Mobile Anwendungen",
+    "f3": "Cloud-Lösungen"
+  }
+}

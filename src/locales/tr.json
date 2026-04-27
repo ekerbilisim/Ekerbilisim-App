@@ -1,0 +1,13 @@
+{
+  "hero": {
+    "title": "Geleceğin Teknolojisi",
+    "subtitle": "Eker Bilişim ile dijital dönüşümünüzü hızlandırın. Güvenilir, hızlı ve ölçeklenebilir çözümler.",
+    "cta": "Bize Ulaşın"
+  },
+  "features": {
+    "title": "Hizmetlerimiz",
+    "f1": "Web Geliştirme",
+    "f2": "Mobil Uygulamalar",
+    "f3": "Bulut Çözümleri"
+  }
+}
